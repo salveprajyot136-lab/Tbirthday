@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>💖 Someone Special's Birthday is Coming 💖</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Sacramento&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Falling Petals -->
+    <div class="petals-container">
+        <div class="petal"></div><div class="petal"></div><div class="petal"></div>
+        <div class="petal"></div><div class="petal"></div><div class="petal"></div>
+        <div class="petal"></div><div class="petal"></div><div class="petal"></div>
+        <div class="petal"></div>
+    </div>
+
+    <!-- Floating Hearts -->
+    <div class="hearts-container">
+        <div class="heart">💕</div><div class="heart">💖</div><div class="heart">💗</div>
+        <div class="heart">💓</div><div class="heart">💝</div><div class="heart">💕</div>
+        <div class="heart">💖</div>
+    </div>
+
+    <!-- Cute Animal -->
+    <div class="animal-container" id="animalContainer"></div>
+
+    <!-- Main Container -->
+    <div class="main-container">
+        <div class="card" id="mainCard">
+            <div class="card-front">
+                <h1 class="main-title">💖 Someone Special's Birthday is Coming 💖</h1>
+                
+                <div class="countdown-section" id="countdownSection">
+                    <p class="countdown-text" id="countdownText"></p>
+                </div>
+
+                <div class="password-section" id="passwordSection">
+                    <div class="lock-icon">🔐</div>
+                    <p class="instruction">Enter today's password to unlock your special message</p>
+                    <input type="password" id="passwordInput" placeholder="Enter password" class="password-input">
+                    <button onclick="unlockMessage()" class="unlock-btn">Unlock 💝</button>
+                    <p class="error-message" id="errorMessage"></p>
+                </div>
+
+                <div class="content-section hidden" id="contentSection">
+                    <div class="message-box" id="messageBox"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Firecrackers -->
+    <div class="firecrackers-container" id="firecrackersContainer"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
